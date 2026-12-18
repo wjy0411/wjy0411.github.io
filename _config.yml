@@ -60,6 +60,8 @@ exclude: null
 ignore: null
 theme: vivia
 deploy:
-  type: ''
+  type: git
+  repo: https://github.com/wjy0411/wjy0411.github.io.git
+  branch: main
 archive_generator:
   per_page: 0
