@@ -2,10 +2,10 @@ title: Existing's Blog
 subtitle: ''
 description: ''
 keywords: null
-author: John Doe
-language: en
-timezone: ''
-url: http://example.com
+author: Existing
+language: zh-CN
+timezone: 'Asia/Shanghai'
+url: https://wjy0411.github.io
 permalink: ':year/:month/:day/:title/'
 permalink_defaults: null
 pretty_urls:
