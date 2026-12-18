@@ -22,6 +22,7 @@ jobs:
           node-version: 20
       - run: npm ci
       - run: npx hexo generate
+      - run: npx hexo clean
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./public
