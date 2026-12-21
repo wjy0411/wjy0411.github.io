@@ -23,6 +23,7 @@
     "hexo-server": "^3.0.0",
     "hexo-sync-mp-blog": "^1.0.2",
     "hexo-theme-landscape": "^1.0.0",
-    "hexo-theme-vivia": "^0.5.0"
+    "hexo-theme-vivia": "^0.5.0",
+    "metaweblog-api": "^1.2.0"
   }
 }
