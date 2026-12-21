@@ -65,3 +65,7 @@ deploy:
   branch: main
 archive_generator:
   per_page: 0
+mathjax:
+tags: none # 或 'ams'、'all'
+single_dollars: true # 启用 $...$ 行内公式
+every_page: true # 设为 true 可对所有页面生效，无需单独设置 Front-matter

@@ -77,3 +77,7 @@ comment:
 gauges_analytics: false
 google_analytics: false #UA-xxxxxx
 baidu_analytics: false # ddxxxxxxxxxxxxxxxxx In the https://hm.baidu.com/hm.js? Afterwards
+# Math
+math:
+  mathjax:
+    enable: true    # 启用 MathJax
