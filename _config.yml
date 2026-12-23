@@ -65,7 +65,10 @@ deploy:
   branch: main
 archive_generator:
   per_page: 0
+# MathJax 服务端渲染（hexo-filter-mathjax）
 mathjax:
-tags: none # 或 'ams'、'all'
-single_dollars: true # 启用 $...$ 行内公式
-every_page: true # 设为 true 可对所有页面生效，无需单独设置 Front-matter
+  tags: none
+  single_dollars: true # 启用 $...$ 行内公式
+  every_page: true # 设为 true 可对所有页面生效，无需单独设置 Front-matter
+  packages: # 额外加载的 TeX 宏包
+    - ams # 提供 vmatrix / pmatrix 等矩阵环境
